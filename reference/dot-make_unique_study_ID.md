@@ -32,7 +32,7 @@ Author: Giacomo Antonello (2025-03-17)
 
 ``` r
 full.dat <- bugsigdbr::importBugSigDB()
-#> Using cached version from 2026-11-20 02:47:35
+#> Using cached version from 2026-12-09 17:54:48
 bugSigSimple:::.make_unique_study_ID(full.dat[1:10, ])
 #> # A tibble: 10 × 58
 #>    `Study Identifier` `BSDB ID`    Study     `Study design`     PMID DOI   URL  

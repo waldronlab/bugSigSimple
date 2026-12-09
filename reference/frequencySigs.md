@@ -28,7 +28,7 @@ counts as values), sorted in decreasing order
 
 ``` r
 dat <- bugsigdbr::importBugSigDB()
-#> Using cached version from 2026-11-20 02:47:35
+#> Using cached version from 2026-12-09 17:54:48
 dat.select <- bugsigdbr::getSignatures(dat, tax.level = "genus", exact.tax.level=TRUE)
 dat.select <- dat.select[grep("UP", names(dat.select))] #only "UP" signatures
 frequencySigs(sigs=dat.select, n = 10)

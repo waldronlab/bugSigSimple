@@ -25,7 +25,7 @@ library(tidyverse)
     ## ── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
     ## ✔ dplyr     1.2.1     ✔ readr     2.2.0
     ## ✔ forcats   1.0.1     ✔ stringr   1.6.0
-    ## ✔ ggplot2   4.0.4     ✔ tibble    3.3.1
+    ## ✔ ggplot2   4.0.5     ✔ tibble    3.3.1
     ## ✔ lubridate 1.9.5     ✔ tidyr     1.3.2
     ## ✔ purrr     1.2.2     
     ## ── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
@@ -41,7 +41,7 @@ library(tidyverse)
 dat <- importBugSigDB()
 ```
 
-    ## Using cached version from 2026-11-20 02:49:18
+    ## Using cached version from 2026-12-09 17:56:33
 
 ``` r
 
@@ -105,7 +105,7 @@ efo <- bugsigdbr::getOntology("efo")
 
     ## Loading required namespace: ontologyIndex
 
-    ## Using cached version from 2026-11-20 02:37:20
+    ## Using cached version from 2026-12-09 17:44:52
 
 ``` r
 

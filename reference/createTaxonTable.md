@@ -37,7 +37,7 @@ Can be wrapped in kable_styling(kbl(...)) to format nicely.
 
 ``` r
 full.dat <- bugsigdbr::importBugSigDB()
-#> Using cached version from 2026-11-20 02:47:35
+#> Using cached version from 2026-12-09 17:54:48
 createTaxonTable(full.dat, n=20)
 #> # A tibble: 20 × 6
 #>    `Taxon Name`     `Taxonomic Level` total_signatures increased_signatures

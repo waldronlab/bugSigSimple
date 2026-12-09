@@ -30,7 +30,7 @@ of taxa per signature, drawn from `relevant.sigs`
 
 ``` r
 full.dat <- bugsigdbr::importBugSigDB()
-#> Using cached version from 2026-11-20 02:47:35
+#> Using cached version from 2026-12-09 17:54:48
 my.dat <- full.dat[full.dat$Curator == "Mst Afroza Parvin", ]
 relevant.dat <- full.dat[full.dat$`Body site` %in% my.dat$`Body site`, ]
 relevant.sigs <- bugsigdbr::getSignatures(relevant.dat, tax.level = "genus")

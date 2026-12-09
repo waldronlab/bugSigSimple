@@ -36,7 +36,7 @@ dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(dat)
 ```
 
-    ## [1] 17446    57
+    ## [1] 17726    57
 
 Examine the data pulled in to view variable names
 
@@ -870,8 +870,6 @@ kableExtra::kbl(allfreqs) %>%
 | Veillonella parvula | species | 1 | 1 | 0 | 1.0 | 1 |
 | Parvimonas micra | species | 1 | 1 | 0 | 1.0 | 1 |
 | Calothrix | genus | 1 | 1 | 0 | 1.0 | 1 |
-| Cordyceps militaris | species | 1 | 1 | 0 | 1.0 | 1 |
-| Malassezia globosa | species | 1 | 1 | 0 | 1.0 | 1 |
 | Fusobacterium nucleatum | species | 1 | 1 | 0 | 1.0 | 1 |
 | Chryseobacterium sp. | species | 1 | 1 | 0 | 1.0 | 1 |
 | Chryseobacterium taklimakanense | species | 1 | 1 | 0 | 1.0 | 1 |
@@ -888,6 +886,8 @@ kableExtra::kbl(allfreqs) %>%
 | Deinococcus ficus | species | 1 | 1 | 0 | 1.0 | 1 |
 | Deinococcus sp. NW-56 | species | 1 | 1 | 0 | 1.0 | 1 |
 | Meiothermus | genus | 1 | 1 | 0 | 1.0 | 1 |
+| Cordyceps militaris | species | 1 | 1 | 0 | 1.0 | 1 |
+| Malassezia globosa | species | 1 | 1 | 0 | 1.0 | 1 |
 | Rothia | genus | 1 | 1 | 0 | 1.0 | 1 |
 | Bacillota | phylum | 2 | 2 | 0 | 0.5 | 2 |
 | Clostridium | genus | 2 | 2 | 0 | 0.5 | 2 |

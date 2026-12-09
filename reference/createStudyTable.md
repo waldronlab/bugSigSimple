@@ -30,7 +30,7 @@ kable_styling(kbl(...)) to format nicely.
 
 ``` r
 full.dat <- bugsigdbr::importBugSigDB()
-#> Using cached version from 2026-11-20 02:47:35
+#> Using cached version from 2026-12-09 17:54:48
 createStudyTable(full.dat)
 #> # A tibble: 1,846 × 9
 #>    `Study Identifier` MaxCases MaxControls `Study design` Condition N_signatures
